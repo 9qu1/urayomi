@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="cfio-endpoint" content="https://urayomi.nakamido.workers.dev">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="build" content="1c80391">
+<title>ウラヨミ｜読み合いパーティー3本立て</title>
+<meta name="description" content="「それ、何位のつもり？」「みんなでハンドル」「ピッタリ閉店」— 相手の裏を読むオンラインパーティーゲーム3本立て。3〜8人・スマホでそのまま遊べる。">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#FBF5EA">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ウラヨミ">
+<meta property="og:title" content="ウラヨミ｜読み合いパーティー3本立て">
+<meta property="og:description" content="相手の裏を読むオンラインパーティーゲーム。3〜8人・スマホのブラウザでそのまま遊べる。">
+<meta property="og:url" content="https://9qu1.com/urayomi/">
+<meta property="og:image" content="https://9qu1.com/urayomi/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=1c80391">
+</head>
+<body>
+<div id="app">
+
+  <!-- ═══ ホーム ═══ -->
+  <section id="scr-home" class="screen">
+    <div class="home-hero">
+      <h1 class="logo-row">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5C16.8 5 5 15 5 28.2c0 7.7 4 14.4 10.3 18.7L12 59l13.4-7.8c2.1.4 4.3.6 6.6.6 15.2 0 27-10 27-23.6S47.2 5 32 5z" fill="#F2576A" stroke="#1F2A44" stroke-width="3.2" stroke-linejoin="round"/><path d="M14.5 28.4c4.8-7.2 10.8-10.8 17.5-10.8s12.7 3.6 17.5 10.8c-4.8 7.2-10.8 10.8-17.5 10.8s-12.7-3.6-17.5-10.8z" fill="#fff" stroke="#1F2A44" stroke-width="3.2" stroke-linejoin="round"/><circle cx="32" cy="28.4" r="7.2" fill="#1F2A44"/><circle cx="34.6" cy="25.8" r="2.3" fill="#fff"/></svg>
+        <span class="logo">ウラヨミ</span>
+      </h1>
+      <p class="tagline">相手の裏を読むパーティーゲーム3本立て</p>
+      <img class="hero-img" src="img/hero.webp" alt="スマホを持ってこっそり顔を見合わせる友だち" width="1000" height="396">
+    </div>
+    <div class="panel home-form">
+      <label class="lbl" for="in-name">ニックネーム</label>
+      <input id="in-name" maxlength="10" placeholder="なまえ（10文字まで）" autocomplete="off">
+      <button id="btn-create" class="btn pink big go">ルームをつくる</button>
+      <div class="or">友だちのルームに参加する</div>
+      <div class="join-row">
+        <input id="in-code" inputmode="numeric" maxlength="4" placeholder="0000" autocomplete="off" aria-label="4桁のルームコード">
+        <button id="btn-join" class="btn cyan go">参加する</button>
+      </div>
+    </div>
+    <div class="sec-title">あそべるゲーム（3本立て！）</div>
+    <div class="game-cards">
+      <div class="gcard tone-yellow"><img class="gcard-art" src="img/card-rank.webp" alt=""><div class="gcard-body"><div class="gcard-t">それ、何位のつもり？</div><div class="gcard-m">3〜8人／約15分</div><div class="gcard-s">大喜利の答えを「狙った順位」にねじ込む。面白すぎてもダメ。</div></div></div>
+      <div class="gcard tone-mint"><img class="gcard-art" src="img/card-drive.webp" alt=""><div class="gcard-body"><div class="gcard-t">みんなでハンドル</div><div class="gcard-m">3〜6人／約10分</div><div class="gcard-s">全員の入力を合わせて1台の車を動かす。各自に秘密の寄り道ミッション。</div></div></div>
+      <div class="gcard tone-pink"><img class="gcard-art" src="img/card-shop.webp" alt=""><div class="gcard-body"><div class="gcard-t">ピッタリ閉店</div><div class="gcard-m">3〜8人／約15分</div><div class="gcard-s">屋台の仕入れと値段を同時に決める。安くしすぎると大行列で大混乱。</div></div></div>
+    </div>
+    <p class="center-note">1つのルームで3つとも遊べる。<br>インストールもログインもいらないよ。</p>
+    <a class="rules-link" href="rules.html">📖 くわしい遊び方</a>
+  </section>
+
+  <!-- ═══ HUD ═══ -->
+  <header id="hud" class="hide">
+    <div class="hud-bar"><span id="hud-game"></span><a class="hud-help" href="rules.html" target="_blank" rel="noopener" aria-label="遊び方を別のタブで開く">？</a></div>
+    <div class="hud-row">
+      <span id="hud-round" class="pill mint"></span>
+      <span id="hud-timer" class="timer off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 8.5V13l3 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M9.5 2.5h5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span id="hud-time"></span></span>
+      <span class="pill pink code-pill"><small>ルームコード</small><b id="hud-code"></b></span>
+    </div>
+  </header>
+  <div id="host-dc-bar" class="hide">
+    ⚠️ ホストが切断中…
+    <button id="btn-claimhost" class="btn mini">ホストを引き継ぐ</button>
+  </div>
+  <div id="pause-bar" class="hide">⏸ つながっている人が2人未満なので一時停止中。戻ってきたら続きから</div>
+
+  <!-- ═══ ロビー ═══ -->
+  <section id="scr-lobby" class="screen hide">
+    <div class="panel lobby-code-box">
+      <div class="lbl">ルームコード</div>
+      <div id="lobby-code" class="lobby-code"></div>
+      <button id="btn-share" class="btn cyan">🔗 招待リンクを送る</button>
+      <div id="lobby-link" class="lobby-link"></div>
+      <div class="small">リンクから開くと、コード入力なしで参加できるよ</div>
+    </div>
+    <div class="panel">
+      <div class="lbl">メンバー <span id="lobby-count" class="lbl-count"></span></div>
+      <div id="lobby-players" class="player-chips"></div>
+    </div>
+    <div class="sec-title">ゲームをえらぶ</div>
+    <div id="lobby-who" class="center-note lobby-who"></div>
+    <div id="game-cards" class="game-cards"></div>
+    <button id="btn-start" class="btn pink big go hide">スタート！</button>
+    <div id="lobby-hint" class="center-note"></div>
+    <a class="rules-link" href="rules.html" target="_blank" rel="noopener">📖 ルールを見る（別のタブで開く）</a>
+    <button id="btn-leave" class="btn ghost">ルームを出る</button>
+  </section>
+
+  <!-- ═══ ゲーム画面（JSで描画） ═══ -->
+  <section id="scr-rank" class="screen hide"></section>
+  <section id="scr-drive" class="screen hide"></section>
+  <section id="scr-shop" class="screen hide"></section>
+
+  <div id="toast" class="hide"></div>
+  <div id="net-bar" class="hide" role="status">📡 通信が切れました。つなぎ直し中…</div>
+
+  <!-- 別のタブ・別の端末にこの席を取られたとき -->
+  <div id="takeover" class="sheet hide" role="dialog" aria-modal="true">
+    <div class="sheet-box">
+      <div class="step-title">別の画面でこの席が開かれたよ</div>
+      <p class="note">同じ席を2つの画面で開くと取り合いになるので、こちらは待機中です。どちらで遊ぶか選んでね。</p>
+      <button id="btn-retake" class="btn pink big">この画面で続ける</button>
+      <button id="btn-takeover-home" class="btn ghost">ホームに戻る</button>
+    </div>
+  </div>
+</div>
+<script src="socket.io/socket.io.js?v=1c80391"></script>
+<script src="client.js?v=1c80391"></script>
+</body>
+</html>

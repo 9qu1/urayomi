@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>遊び方｜ウラヨミ</title>
+<meta name="description" content="ウラヨミの遊び方。「それ、何位のつもり？」「みんなでハンドル」「ピッタリ閉店」の3つのルールと、部屋の作り方。">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=1c80391">
+<style>
+  .rules { padding-top: 18px; }
+  .rules h1 { font-weight: 800; font-size: 28px; text-align: center; margin: 8px 0 4px; color: var(--navy); }
+  .rules h1 span { color: var(--coral); }
+  .rules .lead { text-align: center; color: var(--mut); font-size: 13px; margin-bottom: 14px; font-weight: 700; }
+  .rules h2 { font-weight: 800; font-size: 19px; margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+  .rules h2 img { width: 52px; height: 44px; object-fit: contain; }
+  .rules h3 { font-size: 14px; color: var(--coral-d); margin: 12px 0 2px; }
+  .rules .meta { font-size: 12px; color: var(--coral-d); font-weight: 800; margin-bottom: 6px; }
+  .rules ul, .rules ol { padding-left: 1.3em; }
+  .rules li { margin: 3px 0; }
+  .rules b { color: var(--coral-d); }
+  .rules .ex { background: var(--card2); border-radius: 12px; padding: 8px 12px; font-size: 13px; margin-top: 8px; }
+  .rules .back { margin: 18px 0 6px; }
+</style>
+</head>
+<body>
+<div id="app" class="rules">
+  <h1>ウラヨミの<span>遊び方</span></h1>
+  <p class="lead">相手の裏を読むパーティーゲーム3本立て。<br>スマホのブラウザだけで、3〜8人で遊べます。</p>
+
+  <section class="panel">
+    <h2>はじめかた</h2>
+    <ol>
+      <li>1人が「ルームをつくる」を押す（この人がホスト）</li>
+      <li>出てきた<b>4桁のコード</b>か「招待リンクを送る」で、みんなを呼ぶ</li>
+      <li>ホストがゲームをえらんで「スタート！」</li>
+      <li>終わったら「同じゲームをもう一回」か「ロビーに戻る」で別のゲームへ</li>
+    </ol>
+    <h3>こまったときは</h3>
+    <ul>
+      <li>通信が切れても、自動でつなぎ直して元の席に戻ります</li>
+      <li>別のスマホで入り直すときは、<b>同じ名前</b>で参加すると前の席を引き継げます</li>
+      <li>ゲームの途中で入った人は見学になり、次のゲームから参加できます</li>
+      <li>つながっている人が2人未満になると、時間を止めて戻りを待ちます</li>
+      <li>ホストが戻ってこないときは「ホストを引き継ぐ」を押せます</li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <h2><img src="img/card-rank.webp" alt="">それ、何位のつもり？</h2>
+    <div class="meta">3〜8人／約15分</div>
+    <p>大喜利の答えを「狙った順位」にねじ込むゲーム。面白すぎてもダメ。</p>
+    <ol>
+      <li>毎ラウンド1人が<b>親</b>。お題が出たら、親以外の人が答えを書く</li>
+      <li>答える人には、自分にしか見えない<b>「狙う順位」</b>（1位〜最下位）がこっそり配られる</li>
+      <li>全員が出したら、親が名前を伏せた答えを<b>面白い順</b>に並べる</li>
+      <li>狙いどおりの順位なら <b>+3点</b>、1つズレなら <b>+1点</b></li>
+    </ol>
+    <p class="ex">例：狙いが「最下位」なら、わざとつまらない答えを書く。でも親に読まれたら、逆に上の順位に置かれるかも…。結果画面では全員の狙いが公開されます。</p>
+    <ul>
+      <li>親は得点なし。全員が1回ずつ親をやるので公平です</li>
+      <li>答えは90秒、並べるのは150秒まで</li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <h2><img src="img/card-drive.webp" alt="">みんなでハンドル</h2>
+    <div class="meta">3〜6人／約10分</div>
+    <p>全員の入力を合わせて、1台の車を動かす協力ゲーム。でも行きたい場所は人それぞれ。</p>
+    <ol>
+      <li>毎ターン、全員が「北・南・東・西・停止」を同時にえらぶ</li>
+      <li>車は<b>「東の数−西の数」「南の数−北の数」</b>の分だけ動く（1方向に最大2マス・横→縦の順）</li>
+      <li>燃料がなくなる前にゴールの🏁に着けば、<b>全員 +3点</b></li>
+      <li>各自には<b>秘密のミッション</b>がある（「◯◯に寄る」「◯◯に近づかない」「燃料2以下でゴール」など）。達成で <b>+2点</b></li>
+    </ol>
+    <p class="ex">ターン中に見えるのは「北◯人・東◯人…」の数だけ。誰が何を押したかは、最後の結果画面で全部バレます。</p>
+  </section>
+
+  <section class="panel">
+    <h2><img src="img/card-shop.webp" alt="">ピッタリ閉店</h2>
+    <div class="meta">3〜8人／約15分</div>
+    <p>全員が屋台の店長。売れなくても、売れすぎても負けるお店ゲーム。5日間で所持金がいちばん多い人の勝ち。</p>
+    <ol>
+      <li>毎日、天気やイベントと<b>予想の客数</b>が出る</li>
+      <li>全員が同時に、<b>仕入れ数</b>（0〜20個・1個150円）と<b>値段</b>（300〜800円）を決める</li>
+      <li>お客さんは1人ずつ、在庫のある店のうち<b>いちばん安い店</b>に行く</li>
+      <li>1つの店がさばけるのは<b>1日10人まで</b>。それを超えると1人につき −100円の大混乱</li>
+      <li>仕入れた分を<b>ピッタリ売り切る</b>と +300円のボーナス</li>
+    </ol>
+    <p class="ex">みんなが安くたくさん仕入れると売れ残り、みんなが高くすると1人だけ安い店が独り占め。2日目からは、ときどき予報が大はずれします。</p>
+  </section>
+
+  <a class="btn pink big go back" href="./">あそびにいく</a>
+</div>
+</body>
+</html>
