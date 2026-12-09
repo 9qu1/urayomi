@@ -1080,6 +1080,7 @@
     // 入っている部屋の state だけ受け取る（出た部屋から遅れて届いたものでゲーム画面に引き戻されない）
     if (!st || !joinedCode || st.code !== joinedCode || st.code === leftCode) return;
     const wasPaused = S && S.paused;
+    if (S && S.screen === 'lobby' && st.screen !== 'lobby') window.kazoe?.('play'); // 遊ばれた回数
     S = st;
     netUp();
     if (st.paused && !wasPaused) toast('つながっている人が2人未満なので一時停止中');
